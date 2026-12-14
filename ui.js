@@ -30,7 +30,7 @@
       var u = Math.min(w, h);
       neon(ctx, 'PIXEL', w / 2, h * 0.28, u * 0.13, '#0ff', 24);
       neon(ctx, 'SWARM', w / 2, h * 0.28 + u * 0.14, u * 0.13, '#f0f', 24);
-      neon(ctx, 'Lead the swarm. Collect sparks. Dodge hunters.', w / 2, h * 0.58, Math.max(12, u * 0.035), '#bbf', 6);
+      neon(ctx, 'Lead the swarm. Collect sparks. Dodge hunters.', w / 2, h * 0.58, Math.min(Math.max(12, u * 0.035), w / 30), '#bbf', 6);
       neon(ctx, 'Mouse / touch / arrow keys to steer', w / 2, h * 0.63, Math.max(12, u * 0.03), '#88c', 4);
       ctx.globalAlpha = 0.4 + 0.6 * pulse(t, 4);
       neon(ctx, 'TAP OR PRESS SPACE TO START', w / 2, h * 0.75, Math.max(14, u * 0.045), '#ff0', 14);
